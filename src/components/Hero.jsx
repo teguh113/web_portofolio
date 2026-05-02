@@ -5,9 +5,9 @@ export default function Hero() {
   return (
     <section className="relative min-h-screen flex items-center justify-center overflow-hidden pt-20">
       {/* Background Shapes */}
-      <div className="absolute inset-0 z-0">
-        <div className="absolute top-1/4 -left-20 w-72 h-72 bg-primary-500/20 rounded-full blur-[120px] animate-pulse" />
-        <div className="absolute bottom-1/4 -right-20 w-96 h-96 bg-secondary-500/20 rounded-full blur-[120px] animate-pulse delay-700" />
+      <div className="absolute inset-0 z-0 overflow-hidden pointer-events-none">
+        <div className="absolute top-1/4 -left-20 w-48 sm:w-72 h-48 sm:h-72 bg-primary-500/20 rounded-full blur-[80px] sm:blur-[120px] animate-pulse" />
+        <div className="absolute bottom-1/4 -right-20 w-64 sm:w-96 h-64 sm:h-96 bg-secondary-500/20 rounded-full blur-[80px] sm:blur-[120px] animate-pulse delay-700" />
       </div>
 
       <div className="container mx-auto px-4 sm:px-6 relative z-10 text-center">
@@ -25,7 +25,7 @@ export default function Hero() {
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6, delay: 0.1 }}
-          className="text-4xl sm:text-5xl md:text-8xl font-black mb-6 tracking-tight leading-tight"
+          className="text-3xl sm:text-5xl md:text-8xl font-black mb-6 tracking-tight leading-tight"
         >
           Connecting the <br className="hidden sm:block" />
           <span className="gradient-text">World Through Tech</span>
