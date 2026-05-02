@@ -7,7 +7,7 @@ const projects = [
     id: 1,
     title: 'Pembuatan antena triple-band',
     category: 'antena',
-    image: '/images/proyek1.png',
+    image: 'images/proyek1.png',
     description: 'Desain antena ini menggabungkan circular ring, Y-shaped strip, dan defected ground plane untuk menghasilkan tiga mode resonansi tanpa menambah ukuran. Antena menggunakan substrat FR4 berukuran 38 × 25 mm dengan ketebalan 1,6 mm, serta feed line 50 Ω (lebar 2,4 mm dan panjang 12,06 mm). Circular ring menghasilkan resonansi pada 2,5 GHz dan 5,5 GHz, Y-strip menambah resonansi 3,5 GHz, sementara defected ground plane meningkatkan matching dan membentuk pita tambahan. Hasilnya, antena memiliki return loss ≤ –10 dB, gain 1,8–2,6 dBi, dan pola radiasi yang stabil.',
     tech: ['antena', 'mikrostrip'],
     links: { github: '#', live: '#' }
@@ -76,7 +76,7 @@ export default function Projects() {
           </motion.button>
         </div>
 
-        <div className="grid grid-cols-2 lg:grid-cols-3 gap-4 md:gap-10">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-10">
           {projects.map((project, i) => (
             <motion.div
               key={project.id}
@@ -108,8 +108,8 @@ export default function Projects() {
                 </div>
               </div>
               
-              <h3 className="text-lg md:text-2xl font-bold mb-2 group-hover:gradient-text transition-all duration-300 line-clamp-1">{project.title}</h3>
-              <p className="text-xs md:text-base text-slate-500 dark:text-slate-400 mb-4 line-clamp-2">{project.description}</p>
+              <h3 className="text-xl md:text-2xl font-bold mb-2 group-hover:gradient-text transition-all duration-300 line-clamp-1">{project.title}</h3>
+              <p className="text-sm md:text-base text-slate-500 dark:text-slate-400 mb-4 line-clamp-2">{project.description}</p>
               <div className="flex flex-wrap gap-3">
                 {project.tech.map((t, idx) => (
                   <span key={idx} className="text-xs font-semibold px-3 py-1 rounded-lg bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-slate-800">

@@ -45,7 +45,7 @@ export default function About() {
       <div className="absolute top-1/4 left-1/4 w-[300px] md:w-[600px] h-[300px] md:h-[600px] bg-blue-500/5 dark:bg-blue-600/10 rounded-full blur-[80px] md:blur-[150px] pointer-events-none" />
       <div className="absolute bottom-1/4 right-1/4 w-[300px] md:w-[600px] h-[300px] md:h-[600px] bg-indigo-500/5 dark:bg-indigo-600/10 rounded-full blur-[80px] md:blur-[150px] pointer-events-none" />
 
-      <div className="max-w-7xl mx-auto px-6 w-full relative z-10 mt-0">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 w-full relative z-10 mt-0">
         <div className="relative flex flex-col lg:flex-row items-center justify-between gap-0 lg:gap-12 lg:min-h-[600px]">
 
           {/* Left: Introduction & Name */}
@@ -54,39 +54,39 @@ export default function About() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.8 }}
-            className="flex-1 text-center lg:text-left z-30 lg:pr-20"
+            className="flex-1 text-center lg:text-left z-30 lg:pr-20 mb-8 lg:mb-0"
           >
-            <span className="text-primary-600 dark:text-blue-400 font-bold tracking-[0.2em] mb-4 block text-xs md:text-sm">
+            <span className="text-primary-600 dark:text-blue-400 font-bold tracking-[0.2em] mb-4 block text-[10px] sm:text-xs md:text-sm">
               HELLO I AM
             </span>
-            <h1 className="text-4xl md:text-6xl lg:text-8xl font-black leading-[1.1] mb-2 md:mb-8 tracking-tighter text-slate-900 dark:text-white">
-              Teguh <br />
+            <h1 className="text-5xl sm:text-6xl md:text-7xl lg:text-8xl font-black leading-tight mb-2 md:mb-8 tracking-tighter text-slate-900 dark:text-white">
+              Teguh <br className="hidden sm:block" />
               Susilo
             </h1>
 
           </motion.div>
 
           {/* Center: Profile Image (Responsive Positioning) */}
-          <div className="relative lg:absolute lg:inset-0 flex justify-center items-end lg:items-center pointer-events-none z-20 mb-0 lg:mb-0">
+          <div className="relative lg:absolute lg:inset-0 flex justify-center items-end lg:items-center pointer-events-none z-20 mb-12 lg:mb-0">
             <motion.div
               style={{ x: imgX, y: imgY, rotateX, rotateY, perspective: 1000 }}
-              className="relative w-full max-w-[300px] md:max-w-md lg:max-w-4xl h-full flex justify-center items-end lg:items-center"
+              className="relative w-full max-w-[280px] sm:max-w-xs md:max-w-md lg:max-w-4xl h-full flex justify-center items-end lg:items-center"
             >
               <div className="relative group w-full h-full flex justify-center items-end lg:items-center">
                 {/* Glow behind image */}
-                <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[200px] md:w-[400px] h-[200px] md:h-[400px] bg-blue-500/10 dark:bg-blue-500/20 blur-[60px] md:blur-[120px] rounded-full opacity-60 pointer-events-none" />
+                <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[150px] sm:w-[200px] md:w-[400px] h-[150px] sm:h-[200px] md:h-[400px] bg-blue-500/10 dark:bg-blue-500/20 blur-[60px] md:blur-[120px] rounded-full opacity-60 pointer-events-none" />
 
                 <motion.div
                   animate={{ y: [0, -10, 0] }}
                   transition={{ duration: 6, repeat: Infinity, ease: "easeInOut" }}
-                  className="relative w-[280px] md:w-[450px] lg:w-[650px] h-auto aspect-[3/4] lg:aspect-auto lg:h-[85vh] overflow-hidden pointer-events-auto"
+                  className="relative w-full h-auto aspect-[3/4] lg:aspect-auto lg:h-[85vh] overflow-hidden pointer-events-auto"
                   style={{
-                    WebkitMaskImage: 'linear-gradient(to bottom, black 80%, transparent 100%)',
-                    maskImage: 'linear-gradient(to bottom, black 80%, transparent 100%)'
+                    WebkitMaskImage: 'linear-gradient(to bottom, black 85%, transparent 100%)',
+                    maskImage: 'linear-gradient(to bottom, black 85%, transparent 100%)'
                   }}
                 >
                   <img
-                    src="/images/teguh.png"
+                    src="images/teguh.png"
                     alt="TEGUH"
                     className="w-full h-full object-contain filter drop-shadow-[0_10px_30px_rgba(0,0,0,0.1)] dark:drop-shadow-[0_20px_50px_rgba(0,0,0,0.3)]"
                   />

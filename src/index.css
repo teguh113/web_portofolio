@@ -27,9 +27,9 @@
   .btn-outline {
     @apply px-6 py-3 border-2 border-primary-600 text-primary-600 dark:text-primary-400 font-medium rounded-full hover:bg-primary-50 dark:hover:bg-primary-950/30 transition-all duration-300 active:scale-95;
   }
-  /* Padding standar untuk setiap section */
+  /* Padding standar untuk setiap section yang responsif */
   .section-padding {
-    @apply py-20 px-6 md:px-12 lg:px-24;
+    @apply py-16 px-4 sm:px-6 md:px-12 lg:px-24;
   }
   /* Style glassmorphism untuk kartu atau container */
   .glass {

@@ -10,7 +10,7 @@ export default function Hero() {
         <div className="absolute bottom-1/4 -right-20 w-96 h-96 bg-secondary-500/20 rounded-full blur-[120px] animate-pulse delay-700" />
       </div>
 
-      <div className="container mx-auto px-6 relative z-10 text-center">
+      <div className="container mx-auto px-4 sm:px-6 relative z-10 text-center">
         <motion.div
           initial={{ opacity: 0, scale: 0.8 }}
           animate={{ opacity: 1, scale: 1 }}
@@ -25,9 +25,9 @@ export default function Hero() {
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6, delay: 0.1 }}
-          className="text-5xl md:text-8xl font-black mb-6 tracking-tight"
+          className="text-4xl sm:text-5xl md:text-8xl font-black mb-6 tracking-tight leading-tight"
         >
-          Connecting the <br />
+          Connecting the <br className="hidden sm:block" />
           <span className="gradient-text">World Through Tech</span>
         </motion.h1>
 
@@ -35,7 +35,7 @@ export default function Hero() {
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6, delay: 0.2 }}
-          className="text-lg md:text-xl text-slate-600 dark:text-slate-400 max-w-2xl mx-auto mb-10 leading-relaxed"
+          className="text-base sm:text-lg md:text-xl text-slate-600 dark:text-slate-400 max-w-2xl mx-auto mb-10 leading-relaxed px-4"
         >
           I'm a Telecommunications Engineering student & Developer specializing in networking, IoT systems, and building robust digital solutions.
         </motion.p>

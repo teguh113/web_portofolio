@@ -8,7 +8,7 @@ const achievements = [
     title: 'Internasional Student Community Service (ISCE)',
     issuer: 'Institut Teknologi Sumatera',
     date: '2025',
-    image: '/images/prestasi1.jpg', // Placeholder image path
+    image: 'images/prestasi1.jpg', // Placeholder image path
     description: 'ISCE atau KKN Bersama Internasional adalah program pengabdian masyarakat yang melibatkan mahasiswa dari berbagai kampus untuk bekerja sama dalam proyek sosial, pendidikan, atau pembangunan di suatu wilayah tertentu. Program ini bertujuan meningkatkan kepedulian global, kemampuan kolaborasi lintas budaya, serta memberikan kontribusi nyata bagi masyarakat lokal melalui pendekatan internasional.',
     link: '#',
     icon: <Star className="text-yellow-500" />
@@ -18,7 +18,7 @@ const achievements = [
     title: 'JUARA 1 SCRABBLE',
     issuer: 'SMAN 1 PRINGSEWU',
     date: '2023',
-    image: '/images/prestasi2.jpeg', // Placeholder image path
+    image: 'images/prestasi2.jpeg', // Placeholder image path
     description: 'Juara 1 Scrabble adalah pemain yang berhasil meraih skor tertinggi dalam pertandingan dengan kemampuan unggul dalam menyusun kata dari huruf acak. Prestasi ini menunjukkan penguasaan kosakata yang luas, strategi penempatan kata yang efektif, serta ketelitian dalam memanfaatkan nilai setiap huruf dan posisi di papan permainan.',
     link: '#',
     icon: <Award className="text-blue-500" />
@@ -28,7 +28,7 @@ const achievements = [
     title: 'JUARA 3 SCRABBLE',
     issuer: 'Universitas Bandar Lampung',
     date: '2022',
-    image: '/images/prestasi3.jpeg', // Placeholder image path
+    image: 'images/prestasi3.jpeg', // Placeholder image path
     description: 'Berhasil meraih posisi ketiga dalam sebuah kompetisi permainan Scrabble, yaitu permainan menyusun kata dari huruf-huruf yang tersedia untuk memperoleh skor tertinggi. Pencapaian ini menunjukkan kemampuan yang baik dalam kosakata, strategi, serta kecepatan berpikir dalam menyusun kata secara efektif.',
     link: '#',
     icon: <Medal className="text-emerald-500" />
@@ -38,7 +38,7 @@ const achievements = [
     title: 'JUARA 3 OSN MATEMATIKA TINGKAT KABUPATEN',
     issuer: 'DINAS PENDIDIKAN',
     date: '2019',
-    image: '/images/prestasi4.jpeg', // Placeholder image path
+    image: 'images/prestasi4.jpeg', // Placeholder image path
     description: 'Juara 3 OSN Matematika tingkat kabupaten jenjang SMP merupakan prestasi akademik yang menunjukkan kemampuan siswa dalam memahami, menganalisis, dan menyelesaikan soal matematika tingkat olimpiade. Pencapaian ini mencerminkan penguasaan konsep yang kuat, ketelitian dalam berpikir logis, serta daya saing yang tinggi di antara peserta terbaik dari berbagai sekolah di tingkat kabupaten.',
     link: '#',
     icon: <Trophy className="text-purple-500" />
@@ -78,7 +78,7 @@ export default function Achievements() {
           </motion.p>
         </div>
 
-        <div className="grid grid-cols-2 lg:grid-cols-3 gap-4 md:gap-8">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-8">
           {achievements.map((item, i) => (
             <motion.div
               key={item.id}
@@ -105,7 +105,7 @@ export default function Achievements() {
                 <span className="text-[10px] font-bold uppercase tracking-widest px-2 py-0.5 rounded-md bg-amber-100 dark:bg-amber-900/30 text-amber-600 dark:text-amber-400">Award</span>
                 <span className="text-[10px] font-bold uppercase tracking-widest text-slate-500">{item.issuer}</span>
               </div>
-              <h3 className="text-sm md:text-xl font-bold mb-3 group-hover:gradient-text transition-all duration-300 line-clamp-2">{item.title}</h3>
+              <h3 className="text-lg md:text-xl font-bold mb-3 group-hover:gradient-text transition-all duration-300 line-clamp-2">{item.title}</h3>
               <div className="flex items-center gap-3 text-[10px] md:text-sm text-slate-500">
                 <div className="flex items-center gap-1">
                   <Calendar size={12} />

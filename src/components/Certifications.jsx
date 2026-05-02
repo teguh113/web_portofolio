@@ -8,7 +8,7 @@ const certifications = [
     title: 'Mikrotik Dasar',
     issuer: 'IDN-Networkers (IDN.ID)',
     date: '2025',
-    image: '/images/sertifikat1.jpg',
+    image: 'images/sertifikat1.jpg',
     description: 'Course Mikrotik Dasar dari IDN Networkers adalah pelatihan untuk pemula yang membahas dasar-dasar jaringan dan konfigurasi router MikroTik, seperti IP addressing, DHCP, NAT, dan firewall.',
     credentialId: 'IDN-1754489910-182-62454',
     link: 'https://lms.idn.id/cert-verification/'
@@ -18,7 +18,7 @@ const certifications = [
     title: 'Jaringan Dasar',
     issuer: 'IDN-Networkers (IDN.ID)',
     date: '2026',
-    image: '/images/sertifikat2.jpg',
+    image: 'images/sertifikat2.jpg',
     description: 'Course Jaringan Dasar dari IDN Networkers adalah pembelajaran untuk pemula yang membahas konsep dasar jaringan komputer, seperti jenis jaringan, perangkat (router, switch), IP addressing, dan protokol TCP/IP.',
     credentialId: 'IDN-1774706925-180-62454',
     link: 'https://lms.idn.id/cert-verification/'
@@ -68,7 +68,7 @@ export default function Certifications() {
           </motion.p>
         </div>
 
-        <div className="grid grid-cols-2 md:grid-cols-2 lg:grid-cols-3 gap-4 md:gap-8">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-8">
           {certifications.map((cert, i) => (
             <motion.div
               key={cert.id}
@@ -92,7 +92,7 @@ export default function Certifications() {
                 <ShieldCheck size={16} className="text-primary-600" />
                 <span className="text-xs font-bold uppercase tracking-widest text-slate-500">{cert.issuer}</span>
               </div>
-              <h3 className="text-sm md:text-xl font-bold mb-3 group-hover:gradient-text transition-all duration-300 line-clamp-2">{cert.title}</h3>
+              <h3 className="text-lg md:text-xl font-bold mb-3 group-hover:gradient-text transition-all duration-300 line-clamp-2">{cert.title}</h3>
               <div className="flex items-center gap-4 text-sm text-slate-500">
                 <div className="flex items-center gap-1">
                   <Calendar size={14} />

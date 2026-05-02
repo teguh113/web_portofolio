@@ -7,12 +7,13 @@ export default function Footer() {
   return (
     <footer className="py-12 px-6 border-t border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-950">
       <div className="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-8">
-        <div>
-          {/* Logo / Brand in Footer */}
+        <div className="flex flex-col items-center md:items-start gap-4">
           <a href="#" className="text-2xl font-bold gradient-text tracking-tighter">
-          
+            TEGUH SUSILO
           </a>
-      
+          <p className="text-slate-500 text-sm max-w-xs text-center md:text-left">
+            Telecommunications Engineering student & Digital Solution Developer.
+          </p>
         </div>
 
         <div className="flex flex-col items-center md:items-end gap-4">

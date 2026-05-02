@@ -5,7 +5,7 @@ export default function Contact() {
   return (
     <section id="contact" className="section-padding bg-slate-50 dark:bg-slate-900/50">
       <div className="max-w-7xl mx-auto">
-        <div className="grid lg:grid-cols-2 gap-16">
+        <div className="grid lg:grid-cols-2 gap-12 lg:gap-16">
           {/* Kolom Informasi Kontak */}
           <motion.div
             initial={{ opacity: 0, x: -30 }}
@@ -75,7 +75,7 @@ export default function Contact() {
             initial={{ opacity: 0, x: 30 }}
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true }}
-            className="glass p-8 md:p-10 rounded-3xl"
+            className="glass p-6 sm:p-8 md:p-10 rounded-3xl"
           >
             <form onSubmit={(e) => e.preventDefault()} className="space-y-6">
               <div className="grid md:grid-cols-2 gap-6">
